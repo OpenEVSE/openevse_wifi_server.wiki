@@ -2,7 +2,7 @@ This page is for a general shared dumping ground for information related to Open
 
 ## Notes
 
-OpenEVSE/ESP8266_WiFi_v2.x#114
+[#114](https://github.com/OpenEVSE/ESP8266_WiFi_v2.x/issues/114)
 
 ![OLEV grant](https://user-images.githubusercontent.com/758844/51488684-1a9c4d00-1d9e-11e9-9068-02e332e8053a.jpg)
 
@@ -21,7 +21,7 @@ OpenEVSE/ESP8266_WiFi_v2.x#114
 
 ### Charge Point Simulators
 
-* steve/issues/53
+* https://github.com/RWTH-i5-IDSG/steve/issues/53
 * [OCPP 2.0](https://github.com/JavaIsJavaScript/OCPP-2.0-CP-Simulator)
 * [OCPP 1.6](https://github.com/JavaIsJavaScript/OCPP-J-CP-Simulator))
 
